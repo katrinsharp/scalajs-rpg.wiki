@@ -21,12 +21,22 @@ Continuous client side compilation with no optimization:
  
 sbt ~fastOptJS 
 
-Now you can open index-fastOpt.html from root directory in your web browser and see very ugly page containing the header 'ScalaJS-RPG - fast-optimized versio' and statement: 'From shared: 4'. The beauty is that the number 4 comes from the shared code manipulated in Scala, the result is html.
+Now you can open index-fastOpt.html from root directory in your web browser and see very ugly page containing the header 'ScalaJS-RPG - fast-optimized version' and statement: 'From shared: 4'. The beauty is that the number 4 comes from the shared code manipulated in Scala, the result is html.
 
 ## Step 3: Managing dependencies with sbt-web + the way to insert raw html fragments in the code
 
 The way use 3rd dependencies: js and css. You expect to see 'From shared: 4' jumping to the middle of this page thanks to bootstrap imported and used.
 
 For more info about sbt-web: https://github.com/sbt/sbt-web
+
+## Step 4: Converting raw html into type safe html with scalatags + adding basic external css
+
+Same html fragment but this time is type safe with scalatags.
+
+You expect to see 'From shared: 4' is red now due to custom style from external css implied
+
+Word about scalacss: there is a way out there (https://github.com/japgolly/scalacss) to make the actual css class names type safe. Beyond the scope of this tutorial.. for now ..
+
+## Step 5: 
 
 
