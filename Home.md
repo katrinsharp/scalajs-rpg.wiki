@@ -71,8 +71,8 @@ You expect to see the same but this time todos survive across page reloads. The 
 
 You need to switch to crossJS project to be able to run releaseJs command:
 
-sbt>project crossJS
-sbt>releaseJs
+    sbt>project crossJS
+    sbt>releaseJs
 
 Now you can open index.html (the optimized version) from root directory in your web browser and see nice page.
 
