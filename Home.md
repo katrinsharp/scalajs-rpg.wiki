@@ -4,7 +4,7 @@ Each step has associated git tag, for example step 1 is 'git checkout v10', step
 
 ## Step 1: Cross Project 
 
-The way you should create cross project that is ready for sharing a code between server and client. It is based on https://github.com/scala-js/scalajs-cross-compile-example
+The way you should create cross project that is ready for sharing a code between server and client. It is based on <https://github.com/scala-js/scalajs-cross-compile-example>
 
 Play with sbt commands to see it's working:
 
@@ -27,7 +27,7 @@ Now you can open index-fastOpt.html from root directory in your web browser and 
 
 The way use 3rd dependencies: js and css. You expect to see 'From shared: 4' jumping to the middle of this page thanks to bootstrap imported and used.
 
-For more info about sbt-web: https://github.com/sbt/sbt-web
+For more info about sbt-web: <https://github.com/sbt/sbt-web>
 
 ## Step 4: Converting raw html into type safe html with scalatags + adding basic external css
 
@@ -43,9 +43,9 @@ After all, you don't want to reinvent the wheel so you'd want to pick up a js fr
 
 You expect to see input + button and see results show up above the input box when you click on the button. TODO component..
 
-For more information about reactjs: http://facebook.github.io/react
+For more information about reactjs: <http://facebook.github.io/react>
 
-For more information about scalajs react facade: https://github.com/japgolly/scalajs-react
+For more information about scalajs react facade: <https://github.com/japgolly/scalajs-react>
 
 ## Step 6: Still local/client backend, but 2 components that update each other
 
@@ -77,9 +77,9 @@ Now you can open index.html (the optimized version) from root directory in your 
 
 ### Server packaging: there is several ways:
 
-https://github.com/sbt/sbt-native-packager
-https://github.com/sbt/sbt-onejar
-https://github.com/sbt/sbt-assembly
+<https://github.com/sbt/sbt-native-packager>
+<https://github.com/sbt/sbt-onejar>
+<https://github.com/sbt/sbt-assembly>
 
 ### 
 
