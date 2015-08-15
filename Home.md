@@ -55,6 +55,15 @@ You expect to see 'Suggestions' header under input box. If you type 'wa' as inpu
 
 ## Step 7: Adding server to equation. 
 
-sbt>crossJVM/run
+How to run things:
 
+1. Run your server in sbt console:
+   sbt>crossJVM/run
+2. Run and access your client as before.
+
+Note about server technology: 
 We could go with any Scala based server technology. I like Akka-HTTP, so be it.
+
+You expect to see the same but this time todos survive across page reloads. The style is still ugly ..
+
+## Step 8: 
