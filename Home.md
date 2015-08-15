@@ -43,9 +43,9 @@ After all, you don't want to reinvent the wheel so you'd want to pick up a js fr
 
 You expect to see input + button and see results show up above the input box when you click on the button. TODO component..
 
-+ For more information about reactjs: <http://facebook.github.io/react>
+For more information about reactjs: <http://facebook.github.io/react>
 
-+ For more information about scalajs react facade: <https://github.com/japgolly/scalajs-react>
+For more information about scalajs react facade: <https://github.com/japgolly/scalajs-react>
 
 ## Step 6: Still local/client backend, but 2 components that update each other
 
@@ -57,16 +57,19 @@ You expect to see 'Suggestions' header under input box. If you type 'wa' as inpu
 
 How to run things:
 
-1 Run your server in sbt console:
-   sbt>crossJVM/run
-2 Run and access your client as before.
++ Run your server in sbt console: sbt>crossJVM/run
+
++ Run and access your client as before.
 
 Note about server technology: 
+
 We could go with any Scala based server technology. I like Akka-HTTP, so be it.
 
 You expect to see the same but this time todos survive across page reloads. The style is still ugly ..
 
 ## Step 8: Nice colors! Also, release js command
+
+You need to switch to crossJS project to be able to run releaseJs command:
 
 sbt>project crossJS
 sbt>releaseJs
