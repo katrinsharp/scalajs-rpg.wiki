@@ -81,8 +81,11 @@ Now you can open index.html (the optimized version) from root directory in your 
 ### Server packaging: there is several ways:
 
 <https://github.com/sbt/sbt-native-packager>
+
 <https://github.com/sbt/sbt-onejar>
+
 <https://github.com/sbt/sbt-assembly>
 
-### 
+### Packaging client side:
 
+You need to copy everything that index.html is referencing in one place and update index.html to have correct paths. 
