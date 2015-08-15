@@ -19,7 +19,7 @@ The way you you can manipulate your dom - it shows you how to import and use you
 
 Continuous client side compilation with no optimization:
  
-sbt ~fastOptJS 
+sbt ~fastOptJS (you're going to use it through the rest of tutorial). Note: It picks up the code changes, but the project changes, so if you change dependencies or such, restart it. 
 
 Now you can open index-fastOpt.html from root directory in your web browser and see very ugly page containing the header 'ScalaJS-RPG - fast-optimized version' and statement: 'From shared: 4'. The beauty is that the number 4 comes from the shared code manipulated in Scala, the result is html.
 
@@ -37,10 +37,19 @@ You expect to see 'From shared: 4' is red now due to custom style from external 
 
 Word about scalacss: there is a way out there (https://github.com/japgolly/scalacss) to make the actual css class names type safe. Beyond the scope of this tutorial.. for now ..
 
-## Step 5: Creating client end components with scalajs react facade (and local backend)
+## Step 5: Creating client end components with scalajs react facade (and local/client backend)
 
-After all, you don't want to reinvent the wheel so you'd want to pick up a js framework that has a scalajs facade for it (maybe you want to write one for framework you like and there is no facade for it, yet ..). Anyways, I picked react because it's scalajs facade is awesome!    
+After all, you don't want to reinvent the wheel so you'd want to pick up a js framework that has a scalajs facade for it (maybe you want to write one for framework you like and there is no facade for it, yet ..). Anyways, I picked react because its scalajs facade is awesome!    
+
+You expect to see input + button and see results show up above the input box when you click on the button. TODO component..
 
 For more information about reactjs: http://facebook.github.io/react
 
 For more information about scalajs react facade: https://github.com/japgolly/scalajs-react
+
+## Step 6: Still local/client backend, but 2 components that update each other
+
+Use scalarx to automatically propagate the changes.
+
+You expect to see 'Suggestions' header under input box. If you type 'wa' as input, you expect to see 2 suggestions show up below the input box.
+
