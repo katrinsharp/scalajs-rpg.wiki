@@ -53,3 +53,8 @@ Use scalarx to automatically propagate the changes.
 
 You expect to see 'Suggestions' header under input box. If you type 'wa' as input, you expect to see 2 suggestions show up below the input box.
 
+## Step 7: Adding server to equation. 
+
+sbt>crossJVM/run
+
+We could go with any Scala based server technology. I like Akka-HTTP, so be it.
