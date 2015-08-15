@@ -66,4 +66,20 @@ We could go with any Scala based server technology. I like Akka-HTTP, so be it.
 
 You expect to see the same but this time todos survive across page reloads. The style is still ugly ..
 
-## Step 8: 
+## Step 8: Nice colors! Also, release js command
+
+sbt>project crossJS
+sbt>releaseJs
+
+Now you can open index.html (the optimized version) from root directory in your web browser and see nice page.
+
+## Exercises for the reader:
+
+### Server packaging: there is several ways:
+
+https://github.com/sbt/sbt-native-packager
+https://github.com/sbt/sbt-onejar
+https://github.com/sbt/sbt-assembly
+
+### 
+
