@@ -8,8 +8,8 @@ The way you should create cross project that is ready for sharing a code between
 
 Play with sbt commands to see it's working:
 
-sbt> crossJS/run
-sbt> crossJVM/run
++ sbt> crossJS/run
++ sbt> crossJVM/run
 
 Note: the code diverges from the example in the link by having 'autoimport' statement as first line of build.sbt and it is needed for IntelliJ to parse the project correctly.
 
@@ -43,9 +43,9 @@ After all, you don't want to reinvent the wheel so you'd want to pick up a js fr
 
 You expect to see input + button and see results show up above the input box when you click on the button. TODO component..
 
-For more information about reactjs: <http://facebook.github.io/react>
++ For more information about reactjs: <http://facebook.github.io/react>
 
-For more information about scalajs react facade: <https://github.com/japgolly/scalajs-react>
++ For more information about scalajs react facade: <https://github.com/japgolly/scalajs-react>
 
 ## Step 6: Still local/client backend, but 2 components that update each other
 
@@ -57,9 +57,9 @@ You expect to see 'Suggestions' header under input box. If you type 'wa' as inpu
 
 How to run things:
 
-1. Run your server in sbt console:
+1 Run your server in sbt console:
    sbt>crossJVM/run
-2. Run and access your client as before.
+2 Run and access your client as before.
 
 Note about server technology: 
 We could go with any Scala based server technology. I like Akka-HTTP, so be it.
