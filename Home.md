@@ -37,6 +37,10 @@ You expect to see 'From shared: 4' is red now due to custom style from external 
 
 Word about scalacss: there is a way out there (https://github.com/japgolly/scalacss) to make the actual css class names type safe. Beyond the scope of this tutorial.. for now ..
 
-## Step 5: 
+## Step 5: Creating client end components with scalajs react facade (and local backend)
 
+After all, you don't want to reinvent the wheel so you'd want to pick up a js framework that has a scalajs facade for it (maybe you want to write one for framework you like and there is no facade for it, yet ..). Anyways, I picked react because it's scalajs facade is awesome!    
 
+For more information about reactjs: http://facebook.github.io/react
+
+For more information about scalajs react facade: https://github.com/japgolly/scalajs-react
